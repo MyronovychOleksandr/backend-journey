@@ -44,5 +44,5 @@ Docker and deployment.
 
 ## Stack
 
-Node.js 26 LTS · TypeScript · Fastify · PostgreSQL · Prisma/Drizzle ·
+Node.js 24 LTS · TypeScript · Fastify · PostgreSQL · Prisma/Drizzle ·
 Zod · node:test/Vitest · Docker · GitHub Actions
